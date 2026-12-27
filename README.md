@@ -29,3 +29,5 @@ I earned the ASCM Supply Chain Planning Certificate and I am studying for CPIM, 
 - SlideShare — [Planning for Silicon: Texas Semiconductor Brief](https://www.slideshare.net/slideshow/planning-for-silicon-how-texas-s-semiconductor-boom-is-reshaping-supply-chain-operations/289675731)
 - Credly — [ASCM Supply Chain Planning Certificate](https://www.credly.com/badges/049ad25e-081f-4fbe-9ac3-1cbe6d316b30)
 - SlideShare — [CPIM Inventory & Demand Planning Cheat Sheet](https://www.slideshare.net/slideshow/inventory-demand-planning-fundamentals-a-practical-cpim-study-reference-braden-zilem/289676616)
+
+- [Save Braden Zilem's CPIM study notes on Pinterest](https://www.pinterest.com/pin/527765650106867240/)
