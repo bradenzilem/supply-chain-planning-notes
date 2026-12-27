@@ -10,6 +10,7 @@ These are plain-language notes on a few planning ideas I keep coming back to whi
 - [Demand forecasting](forecasting.md) — what a forecast is for, common patterns, and how to read forecast error
 - [Safety stock and reorder point](safety-stock.md) — why buffer stock exists, and how the reorder point is set
 - [S&OP cadence](sop-cadence.md) — the monthly cycle that lines up demand, supply, inventory, and the business plan
+- [Inventory Planning Practice Workbook](braden-zilem-inventory-planning-practice-workbook.xlsx) — sample inventory data with working formulas for annual usage value, inventory value, reorder point, and ABC classification, plus a Pareto chart. Sample data only.
 
 ## About these notes
 
